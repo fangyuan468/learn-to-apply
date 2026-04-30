@@ -21,6 +21,7 @@
   - [不同硬件和推理引擎模型输出的精度差异](docs/AI/different-hardware-inference-engine-precision-diff.md)
   - [大语言模型（LLM）推理性能优化以及推理框架、后端的评测](docs/AI/llm-inference-optimization-and-framework-benchmark.md)
   - [ai编码的一些思考](docs/AI/ai_engineering_thinking.md)
+  - [微调 BGE Reranker:让模型读懂 dot-notation 结构化文档](docs/AI/blog_bge_reranker_dot_notation.md)
 
 - Play
   - [下载小说的简单工具](https://github.com/767829413/fy-novel)
