@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="520" viewBox="0 0 700 520" role="img" aria-labelledby="title desc">
+  <title id="title">同一个直径标注的三种切图结果</title>
+  <desc id="desc">引线指向左侧零件。初裁把尺寸分给右图，单独扩大左框后两图重复，联合调整后只有左框包含尺寸。</desc>
+  <defs>
+    <g id="views" fill="none" stroke="#243443" stroke-width="2">
+      <path d="M70 40H120V21H186V40H242V103H70Z"/>
+      <circle cx="153" cy="62" r="25"/>
+      <path d="M153 12V113M57 62H255" stroke-width="1" stroke-dasharray="12 4 2 4"/>
+      <path d="M175 50L234 28H362" stroke-width="1.5"/>
+      <path d="M175 50L184 43L186 49Z" fill="#243443" stroke="none"/>
+      <text x="301" y="24" stroke="none" fill="#243443" font-size="22">⌀18</text>
+      <path d="M431 28H615V101H431Z M460 28V101M586 28V101"/>
+      <path d="M431 48H615M431 81H615" stroke-dasharray="7 4"/>
+      <path d="M412 64H633" stroke-width="1" stroke-dasharray="12 4 2 4"/>
+    </g>
+    <rect id="left" x="28" y="2" width="354" height="118" fill="#007e73" fill-opacity=".07" stroke="#007e73" stroke-width="2"/>
+    <rect id="right" x="280" y="2" width="392" height="118" fill="#bc550c" fill-opacity=".07" stroke="#bc550c" stroke-width="2" stroke-dasharray="8 4"/>
+  </defs>
+  <rect width="700" height="520" rx="12" fill="#f7f9fb"/>
+  <g font-family="system-ui, sans-serif" font-size="20" font-weight="500" fill="#243443">
+    <g transform="translate(0 40)">
+      <text x="28" y="-11">① 初裁　左框漏了尺寸，右框多了一个数字</text>
+      <use href="#views"/><use href="#left" transform="translate(8.4 0) scale(.7 1)"/><use href="#right"/>
+    </g>
+    <g transform="translate(0 210)">
+      <text x="28" y="-11">② 只扩左框　两张裁图都带着 ⌀18</text>
+      <use href="#views"/><use href="#left"/><use href="#right"/>
+    </g>
+    <g transform="translate(0 380)">
+      <text x="28" y="-11">③ 联合调整　沿引线把尺寸留给左图</text>
+      <use href="#views"/><use href="#left"/><use href="#right" transform="translate(201.6 0) scale(.7 1)"/>
+    </g>
+  </g>
+</svg>

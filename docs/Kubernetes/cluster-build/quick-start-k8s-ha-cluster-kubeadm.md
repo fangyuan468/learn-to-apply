@@ -16,7 +16,7 @@ $ kubeadm join <Master节点的IP和端口 >
 
 可以借鉴:
 
-[在VMWare中部署你的K8S(1.25.0)集群-kubeadm](../../docs/Kubernetes/quick-start-k8s-cluster-kubeadm.md)
+[在VMWare中部署你的K8S(1.25.0)集群-kubeadm](../../../docs/Kubernetes/cluster-build/quick-start-k8s-cluster-kubeadm.md)
 
 ## 整体规划
 

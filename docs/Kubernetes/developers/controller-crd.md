@@ -5,11 +5,11 @@
 ### 前提条件
 
 * [kubebuilder安装](https://book.kubebuilder.io/quick-start.html)
-* [本地WSL环境搭建](../../docs/Productivity/wsl2-dev.md)
+* [本地WSL环境搭建](../../../docs/Productivity/wsl2-dev.md)
 * [安装kubectl](https://kubernetes.io/docs/tasks/tools/)
 * [安装kind](https://kind.sigs.k8s.io/docs/user/quick-start/)
 * [Kubectl 命令表](http://docs.kubernetes.org.cn/683.html)
-* [kubernetes二次开发](../../docs/Kubernetes/kubernetes-secondary-development.md)
+* [kubernetes二次开发](../../../docs/Kubernetes/developers/kubernetes-secondary-development.md)
 
 我本地的 `golang` `docker` `kubernetes` 版本
 

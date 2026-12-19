@@ -19,10 +19,22 @@
       repo: 'https://github.com/767829413/learn-to-apply',
       coverpage: true,
       loadSidebar: true,
+      alias: { '/.*/_sidebar.md': '/_sidebar.md' },
+      noCompileLinks: ['.*[.](pdf|plantuml)$'],
+      // GitHub 按 Markdown 文件解析路径，Docsify 默认从站点入口解析链接。
+      markdown: {
+        renderer: {
+          link(href, title, text) {
+            const path = href.replace(/^(?:\.\.\/)+(?=(?:docs|media)\/)/, '')
+            return this.origin.link(path, title, text)
+          }
+        }
+      },
       subMaxLevel: 2,
       auto2top: true,
       search: {
-        placeholder: '搜索',
+        placeholder: '搜索文章',
+        namespace: 'learn-to-apply-202612',
         noData: '没有结果',
         depth: 3,
         maxAge: 86400000
@@ -31,8 +43,8 @@
   </script>
   <!-- Docsify v4 -->
   <script src="//cdn.jsdelivr.net/npm/docsify@4"></script>
-  <script src="//cdn.jsdelivr.net/npm/docsify/lib/plugins/search.min.js"></script>
-  <script src="//cdn.jsdelivr.net/npm/docsify/lib/plugins/zoom-image.min.js"></script>
+  <script src="//cdn.jsdelivr.net/npm/docsify@4/lib/plugins/search.min.js"></script>
+  <script src="//cdn.jsdelivr.net/npm/docsify@4/lib/plugins/zoom-image.min.js"></script>
 </body>
 
 </html>

@@ -692,7 +692,7 @@ Default options are read from the following files in the given order:
 
 ### 常用配置项说明
 
-> 这里介绍比较常用的基本配置，更多配置项说明可以参考：[Mysql 服务器配置说明](21.Mysql配置.md)
+> 这里介绍比较常用的基本配置，更多配置项说明可以参考：[Mysql 服务器配置说明](../../../docs/Databases/MySQL/mysql-config.md)
 
 先给出一份常用配置模板，内容如下：
 

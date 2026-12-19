@@ -180,7 +180,7 @@ kubectl delete service web
 
 ### Pod对象: 存在意义
 
-[关于对 Kubernetes 原子调度单位Pod的思考](../../docs/Kubernetes/k8s-atomic-Scheduling.md)
+[关于对 Kubernetes 原子调度单位Pod的思考](../../../docs/Kubernetes/base/k8s-atomic-Scheduling.md)
 
 * Infrastructure Container: 基础容器
   * 维护整个Pod网络空间

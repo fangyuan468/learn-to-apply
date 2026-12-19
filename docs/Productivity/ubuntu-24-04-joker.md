@@ -1,4 +1,4 @@
-# ubuntu 22.04 golang开发使用指瞎
+# Ubuntu 24.04 下的 Go 开发环境调优
 
 ## 系统
 
