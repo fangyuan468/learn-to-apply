@@ -2,7 +2,7 @@
 
 按 Git 可追溯的首次入库年份整理，含早期迁入的文章和题解。新稿暂按整理年份归档。同年按主题排列，可用浏览器的页内查找定位标题。
 
-## 2026 年 · 9 篇
+## 2026 年 · 10 篇
 
 ### AI 工程 · 我的实践
 
@@ -13,6 +13,10 @@
 - [用 OpenCV 切工程图，再让 Agent 看着裁图修正自己](docs/AI/opencv-drawing-agent.md)
 - [如何评估 RAG 系统在真实业务中的效果](docs/AI/rag-business-evaluation.md)
 - [如何设计一个可控、可验证的 AI 编程工作流](docs/AI/verifiable-ai-workflow.md)
+
+### 数据库与存储
+
+- [matrixone-rs · GROUP BY 与常量折叠](docs/Databases/group-by-constant-folding.md)
 
 ### 智能体与模型
 

@@ -6,6 +6,10 @@
 
 ## 最近在写
 
+**最近在做 [matrixone-rs](https://github.com/fangyuan468/matrixone-rs)**
+
+[matrixone-rs 开发笔记：GROUP BY 怎么认出 ABS(1) 和 1？](docs/Databases/group-by-constant-folding.md) 从一个分组报错追到 Rust 内核，再用同一组数据对照直查和两种预处理。
+
 **把一件开发任务交给 Codex**
 
 从知识库的一次计数改动开始，看看为什么三个返回结果需要四行验收数据，几个人协作又是怎么多排了一次队。
