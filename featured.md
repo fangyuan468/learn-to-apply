@@ -26,5 +26,6 @@
 - **Go** · [Mutex 基础](docs/Golang/mutex-base.md) → [扩展操作](docs/Golang/mutex.md) → [Cond 和 Once](docs/Golang/cond-once.md)
 - **数据库** · [MySQL 工作流](docs/Databases/MySQL/mysql-workflow.md) → [索引](docs/Databases/MySQL/mysql-index.md) → [事务](docs/Databases/MySQL/mysql-transaction.md) → [锁](docs/Databases/MySQL/mysql-lock.md)
 - **查询引擎** · [关系数据库查询处理](docs/Databases/rdbms-fundamental.md) → [matrixone-rs 的分组绑定与常量折叠](docs/Databases/group-by-constant-folding.md)
+- **向量检索** · [matrixone-rs 的 IVFFlat 排序修复](docs/Databases/ivfflat-round-null.md) · 用三行数据区分漏掉候选和排错顺序。
 
 [全部文章，按首次入库年份排列](archive.md)

@@ -8,6 +8,8 @@
 
 **最近在做 [matrixone-rs](https://github.com/fangyuan468/matrixone-rs)**
 
+[matrixone-rs 开发笔记：向量索引查遍了所有簇，怎么还少一行？](docs/Databases/ivfflat-round-null.md) 三行数据，两个分簇，一条没有向量的记录。看看为什么扩大探测范围找不回它，查快照时它却出现在最后。
+
 [matrixone-rs 开发笔记：GROUP BY 怎么认出 ABS(1) 和 1？](docs/Databases/group-by-constant-folding.md) 从一个分组报错追到 Rust 内核，再用同一组数据对照直查和两种预处理。
 
 **把一件开发任务交给 Codex**

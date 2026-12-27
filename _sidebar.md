@@ -57,6 +57,7 @@
   - [为用户授予 sudo 权限](docs/A-bit-of-everything/Introduction-to-algorithms/sudo.md)
 
 - 数据库与存储
+  - [matrixone-rs · 向量索引查遍所有簇，怎么还少一行？](docs/Databases/ivfflat-round-null.md)
   - [matrixone-rs · GROUP BY 与常量折叠](docs/Databases/group-by-constant-folding.md)
   - [关系数据库查询处理基础知识扫盲](docs/Databases/rdbms-fundamental.md)
   - [MySQL 系列](docs/Databases/MySQL/README.md)

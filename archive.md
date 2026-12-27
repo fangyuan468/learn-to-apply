@@ -2,7 +2,7 @@
 
 按 Git 可追溯的首次入库年份整理，含早期迁入的文章和题解。新稿暂按整理年份归档。同年按主题排列，可用浏览器的页内查找定位标题。
 
-## 2026 年 · 10 篇
+## 2026 年 · 11 篇
 
 ### AI 工程 · 我的实践
 
@@ -17,6 +17,7 @@
 ### 数据库与存储
 
 - [matrixone-rs · GROUP BY 与常量折叠](docs/Databases/group-by-constant-folding.md)
+- [matrixone-rs · 向量索引查遍所有簇，怎么还少一行？](docs/Databases/ivfflat-round-null.md)
 
 ### 智能体与模型
 
